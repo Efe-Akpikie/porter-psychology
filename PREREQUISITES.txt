@@ -1,0 +1,56 @@
+Porter Psychology Services — Software You Need First
+====================================================
+
+Install these ONCE on your Windows computer before using the website.
+
+NOTE: There is no requirements.txt file. This is a Node.js project.
+      Dependencies are installed automatically when you run:
+      windows\01-First-Time-Setup.bat
+
+
+1. Node.js (required)
+   ---------------------
+   What it does: Runs the website on your computer.
+
+   Download: https://nodejs.org/
+   Choose:   LTS version (recommended for most users)
+
+   After installing, restart your computer, then double-click:
+   windows\00-Check-My-Computer.bat
+
+
+2. Cursor (required)
+   ------------------
+   What it does: AI assistant that helps you change the website
+                 without knowing how to code.
+
+   Download: https://cursor.com/
+
+   After installing:
+   - Open Cursor
+   - File → Open Folder
+   - Choose your Porter Psychology folder (e.g. C:\PorterPsychology)
+
+
+3. Git (optional)
+   ---------------
+   What it does: Helps with online hosting updates. Only needed if
+                 you deploy via GitHub.
+
+   Download: https://git-scm.com/
+
+
+Folder location tip
+-------------------
+Put the project in a simple folder path, for example:
+
+   C:\PorterPsychology
+
+Avoid paths with apostrophes or very long names if possible.
+
+
+Need help?
+----------
+Open Cursor, open this project folder, and type:
+
+   "I'm stuck on setup. Read START-HERE.md and help me step by step."

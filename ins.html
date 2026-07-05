@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lara Akinpelu, MS | Registered Provisional Psychologist | Calgary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#141210",
+              muted: "#494641",
+              paper: "#e8e4de",
+              panel: "#f0ebe4",
+              surface: "#ddd8d0",
+              line: "#c9c3ba",
+              accent: "#5c483c",
+              "accent-hover": "#4a3a30",
+              cream: "#ddd6cc",
+              blush: "#d2c7bc",
+              sage: "#4f5e4f",
+              "sage-muted": "#c8d0c8",
+              mist: "#c5ced4",
+              slate: "#3d4e56",
+              clay: "#956d45",
+            },
+            fontFamily: {
+              serif: ['"Lora"', "Georgia", "serif"],
+              sans: ['"Figtree"', "system-ui", "sans-serif"],
+            },
+            maxWidth: {
+              measure: "42rem",
+              content: "72rem",
+            },
+            boxShadow: {
+              soft: "0 4px 24px -4px rgba(20, 18, 16, 0.12), 0 2px 8px -2px rgba(20, 18, 16, 0.06)",
+              lift: "0 12px 40px -8px rgba(20, 18, 16, 0.16), 0 4px 16px -4px rgba(20, 18, 16, 0.08)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      .link-underline {
+        text-decoration: underline;
+        text-decoration-color: rgba(92, 72, 60, 0.4);
+        text-underline-offset: 3px;
+        transition: text-decoration-color 0.15s ease;
+      }
+      .link-underline:hover {
+        text-decoration-color: #5c483c;
+      }
+      /* hero.jpg in the same folder as this file; scrim keeps type readable */
+      .hero-mesh {
+        position: relative;
+        isolation: isolate;
+        background-color: #e8e4de;
+        background-image:
+          radial-gradient(
+            ellipse 110% 70% at 90% -15%,
+            rgba(210, 199, 188, 0.35) 0%,
+            transparent 50%
+          ),
+          linear-gradient(
+            165deg,
+            rgba(232, 228, 222, 0.9) 0%,
+            rgba(232, 228, 222, 0.72) 42%,
+            rgba(232, 228, 222, 0.58) 100%
+          ),
+          url("hero.jpg");
+        background-size: 100% 100%, 100% 100%, cover;
+        background-position: center, center, center;
+        background-repeat: no-repeat;
+      }
+      .section-label {
+        letter-spacing: 0.14em;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-ink bg-paper text-[17px] leading-relaxed antialiased">
+    <!--
+      Hero background: hero.jpg · Profile photo: lara-profile.jpg (same folder).
+    -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 bg-paper/92 backdrop-blur-md border-b border-line shadow-[0_1px_0_rgba(20,18,16,0.08)]"
+    >
+      <div
+        class="h-1 w-full bg-gradient-to-r from-sage via-accent to-clay opacity-95"
+        aria-hidden="true"
+      ></div>
+      <div
+        class="max-w-content mx-auto px-5 sm:px-8 flex items-center justify-between h-[3.75rem]"
+      >
+        <a
+          href="#"
+          class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-ink"
+          >Lara Akinpelu</a
+        >
+        <nav class="hidden md:flex items-center gap-9 text-[15px] font-medium text-muted">
+          <a href="#focus" class="hover:text-accent transition-colors">Focus of practice</a>
+          <a href="#about" class="hover:text-accent transition-colors">About</a>
+          <a href="#approach" class="hover:text-accent transition-colors">Approach</a>
+          <a href="#writing" class="hover:text-accent transition-colors">Writing</a>
+          <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+        </nav>
+        <a
+          href="#contact"
+          class="text-[15px] font-semibold text-white bg-accent px-5 py-2.5 rounded-lg shadow-soft hover:bg-accent-hover hover:shadow-lift transition-all"
+          >Request appointment</a
+        >
+      </div>
+      <nav
+        class="md:hidden border-t border-line/80 px-5 py-2.5 flex flex-wrap gap-x-5 gap-y-1 text-[13px] font-medium text-muted bg-cream/80"
+        aria-label="Mobile navigation"
+      >
+        <a href="#focus" class="hover:text-accent">Focus</a>
+        <a href="#about" class="hover:text-accent">About</a>
+        <a href="#approach" class="hover:text-accent">Approach</a>
+        <a href="#writing" class="hover:text-accent">Writing</a>
+        <a href="#contact" class="hover:text-accent">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero-mesh pt-32 md:pt-[5.5rem] pb-20 sm:pb-28 border-b border-line/80">
+        <div class="relative z-10 max-w-content mx-auto px-5 sm:px-8">
+          <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <div class="lg:col-span-7 pt-4 lg:pt-10">
+              <p
+                class="section-label text-[12px] font-bold uppercase text-sage mb-5 flex items-center gap-3"
+              >
+                <span class="h-px w-8 bg-sage/50" aria-hidden="true"></span>
+                Registered Provisional Psychologist · College of Alberta Psychologists
+              </p>
+              <h1
+                class="font-serif font-semibold text-[2.65rem] sm:text-5xl lg:text-[3.2rem] leading-[1.11] text-ink mb-8"
+              >
+                Counselling for
+                <span class="text-accent italic font-medium">couples, families,</span>
+                <br class="hidden sm:block" />
+                and individuals in Calgary
+              </h1>
+              <p class="text-muted text-lg max-w-measure mb-10 leading-relaxed">
+                Lara Akinpelu, MS, offers collaborative, culturally responsive
+                therapy grounded in Gottman-informed couples work, cognitive
+                therapy, and solution-focused methods — for children (ages 6+),
+                teens, adults, and couples.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="tel:+14032558577"
+                  class="inline-flex items-center justify-center px-7 py-3.5 bg-slate text-white text-[15px] font-semibold rounded-lg shadow-soft hover:brightness-110 transition-all"
+                  >Call (403) 255-8577</a
+                >
+                <a
+                  href="#contact"
+                  class="inline-flex items-center justify-center px-7 py-3.5 border-2 border-accent/30 text-accent text-[15px] font-semibold rounded-lg bg-panel/85 hover:bg-blush/60 hover:border-accent/45 transition-all"
+                  >Contact &amp; location</a
+                >
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 lg:sticky lg:top-28">
+              <figure class="m-0 relative">
+                <div
+                  class="absolute -inset-3 rounded-2xl bg-gradient-to-br from-blush via-sage-muted/40 to-mist opacity-80 -z-10 blur-sm"
+                  aria-hidden="true"
+                ></div>
+                <div
+                  class="relative aspect-[4/5] bg-surface border border-line overflow-hidden rounded-2xl shadow-lift ring-1 ring-ink/10"
+                >
+                  <img
+                    src="lara-profile.jpg"
+                    alt="Professional portrait of Lara Akinpelu, Registered Provisional Psychologist"
+                    width="640"
+                    height="800"
+                    class="w-full h-full object-cover object-top"
+                    id="profile-photo"
+                  />
+                  <div
+                    id="profile-placeholder"
+                    class="hidden absolute inset-0 flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-cream to-blush"
+                  >
+                    <p class="font-serif text-xl text-ink mb-2">Photograph</p>
+                    <p class="text-sm text-muted max-w-[14rem]">
+                      Add your headshot as
+                      <span class="font-mono text-[13px] text-accent">lara-profile.jpg</span>
+                      in this folder, or change the image path in the HTML.
+                    </p>
+                  </div>
+                </div>
+                <figcaption
+                  class="mt-5 text-sm text-muted leading-snug flex items-center gap-2"
+                >
+                  <span class="inline-block h-2 w-2 rounded-full bg-sage" aria-hidden="true"></span>
+                  Lara Akinpelu, MS · Registered Provisional Psychologist
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Focus -->
+      <section id="focus" class="py-20 sm:py-28 border-b border-line bg-gradient-to-b from-panel to-cream/50">
+        <div class="max-w-content mx-auto px-5 sm:px-8">
+          <div class="max-w-measure mb-14">
+            <p class="section-label text-[12px] font-bold uppercase text-clay mb-3">Services</p>
+            <h2 class="font-serif text-4xl sm:text-[2.75rem] font-semibold text-ink mb-6">
+              Focus of practice
+            </h2>
+            <p class="text-muted text-lg leading-relaxed">
+              Support aligned to your goals — whether you are navigating
+              relationship distress, parenting stress, mood and anxiety, neurodiversity,
+              grief, or faith-integrated counselling.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+            <article
+              class="group rounded-2xl border border-line bg-gradient-to-br from-blush/90 to-panel p-8 shadow-soft hover:shadow-lift transition-shadow duration-300"
+            >
+              <div
+                class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent/15 text-accent font-serif text-lg font-semibold"
+              >
+                1
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-ink mb-4">
+                Couples &amp; relationships
+              </h3>
+              <p class="text-muted mb-6 text-[15px] leading-relaxed">
+                Gottman Method Couples Therapy training (Level 1 &amp; 2).
+                Communication, conflict, reconnection, and parenting as partners.
+              </p>
+              <ul class="text-[15px] text-ink space-y-2.5 list-none pl-0">
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+                  Communication &amp; repair
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-clay" aria-hidden="true"></span>
+                  Relationship &amp; family stress
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true"></span>
+                  Preparing for couples therapy
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="group rounded-2xl border border-line bg-gradient-to-br from-mist to-panel p-8 shadow-soft hover:shadow-lift transition-shadow duration-300"
+            >
+              <div
+                class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-slate/15 text-slate font-serif text-lg font-semibold"
+              >
+                2
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-ink mb-4">
+                Mood, stress &amp; life events
+              </h3>
+              <p class="text-muted mb-6 text-[15px] leading-relaxed">
+                Cognitive-behavioural approaches, including Beck Institute–aligned
+                training in depression and suicide prevention.
+              </p>
+              <ul class="text-[15px] text-ink space-y-2.5 list-none pl-0">
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate" aria-hidden="true"></span>
+                  Anxiety, depression &amp; stress
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate/60" aria-hidden="true"></span>
+                  Anger &amp; regulation
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+                  Grief &amp; loss
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-clay" aria-hidden="true"></span>
+                  Suicide-related concerns
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="group rounded-2xl border border-line bg-gradient-to-br from-sage-muted to-panel p-8 shadow-soft hover:shadow-lift transition-shadow duration-300"
+            >
+              <div
+                class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sage/20 text-sage font-serif text-lg font-semibold"
+              >
+                3
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-ink mb-4">
+                Neurodiversity, family &amp; faith
+              </h3>
+              <p class="text-muted mb-6 text-[15px] leading-relaxed">
+                Certified Autism Specialist. Experience with ADHD, parenting,
+                Christian counselling, and culturally responsive care.
+              </p>
+              <ul class="text-[15px] text-ink space-y-2.5 list-none pl-0">
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true"></span>
+                  Autism &amp; ADHD
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent/70" aria-hidden="true"></span>
+                  Parenting support
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-clay" aria-hidden="true"></span>
+                  Christian counselling
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate/50" aria-hidden="true"></span>
+                  Ethnic minority mental health
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="py-20 sm:py-28 border-b border-line bg-paper relative overflow-hidden">
+        <div
+          class="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 h-[420px] w-[420px] rounded-full bg-sage-muted/45 blur-3xl"
+          aria-hidden="true"
+        ></div>
+        <div class="max-w-content mx-auto px-5 sm:px-8 relative">
+          <div class="grid lg:grid-cols-12 gap-14 lg:gap-20">
+            <div class="lg:col-span-7">
+              <p class="section-label text-[12px] font-bold uppercase text-sage mb-3">Biography</p>
+              <h2 class="font-serif text-4xl sm:text-[2.75rem] font-semibold text-ink mb-2">
+                About Lara
+              </h2>
+              <p class="text-accent font-semibold mb-10 text-lg">MS, Registered Provisional Psychologist</p>
+              <div class="space-y-6 text-muted text-[17px] max-w-measure leading-relaxed">
+                <p>
+                  Lara is registered provisionally with the College of Alberta
+                  Psychologists. She holds a Master’s in General Psychology from
+                  Walden University (Minneapolis, Minnesota) and has completed the
+                  core coursework required for provisional practice in Alberta,
+                  including her minimum 1,600 supervision hours.
+                </p>
+                <p>
+                  She is especially drawn to couples work: strong partnerships
+                  support emotionally stable children, resilient families, and
+                  healthier communities. Her background includes Christian
+                  counselling in West Africa, volunteer work with autistic and ADHD
+                  students in Southeast Asia, and clinical experience in private
+                  mental health care in Calgary across a broad range of presenting
+                  concerns.
+                </p>
+                <p>
+                  Lara is committed to reducing mental health stigma in ethnic
+                  minority communities and to expanding access to culturally informed
+                  counselling for individuals and couples.
+                </p>
+              </div>
+            </div>
+            <aside class="lg:col-span-5">
+              <div
+                class="rounded-2xl border border-sage/30 bg-panel p-8 sm:p-10 shadow-soft ring-1 ring-sage/15"
+              >
+                <div class="flex items-center gap-3 mb-8">
+                  <span class="h-1 w-12 rounded-full bg-gradient-to-r from-accent to-clay" aria-hidden="true"></span>
+                  <h3 class="font-serif text-2xl font-semibold text-ink">
+                    Training &amp; credentials
+                  </h3>
+                </div>
+                <dl class="space-y-6 text-[15px]">
+                  <div class="border-l-2 border-mist pl-4">
+                    <dt class="font-semibold text-slate">Graduate education</dt>
+                    <dd class="text-muted mt-1">M.S., General Psychology — Walden University</dd>
+                  </div>
+                  <div class="border-l-2 border-sage-muted pl-4">
+                    <dt class="font-semibold text-sage">Registration</dt>
+                    <dd class="text-muted mt-1">
+                      Registered Provisional Psychologist, College of Alberta Psychologists
+                    </dd>
+                  </div>
+                  <div class="border-l-2 border-blush pl-4">
+                    <dt class="font-semibold text-accent">Gottman Method</dt>
+                    <dd class="text-muted mt-1">Couples Therapy — Level 1 &amp; Level 2</dd>
+                  </div>
+                  <div class="border-l-2 border-mist pl-4">
+                    <dt class="font-semibold text-slate">Beck Institute</dt>
+                    <dd class="text-muted mt-1">
+                      Cognitive behaviour therapy — depression &amp; suicide prevention
+                    </dd>
+                  </div>
+                  <div class="border-l-2 border-clay/40 pl-4">
+                    <dt class="font-semibold text-clay">Additional designation</dt>
+                    <dd class="text-muted mt-1">Certified Autism Specialist</dd>
+                  </div>
+                </dl>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Approach -->
+      <section id="approach" class="py-20 sm:py-28 border-b border-line bg-gradient-to-b from-panel via-cream/45 to-blush/35">
+        <div class="max-w-content mx-auto px-5 sm:px-8">
+          <p class="section-label text-[12px] font-bold uppercase text-accent mb-3">How we work</p>
+          <h2 class="font-serif text-4xl sm:text-[2.75rem] font-semibold text-ink mb-10 max-w-measure">
+            Therapeutic approach
+          </h2>
+          <div class="max-w-measure space-y-6 text-muted text-[17px] mb-16 leading-relaxed">
+            <p>
+              Lara’s work is collaborative and flexible, grounded in the idea that
+              <em class="text-ink not-italic font-semibold text-accent">we become what we believe we are</em>.
+              She integrates Gottman Method Couples Therapy, Solution Focused
+              Therapy, and cognitive therapy to match each client’s needs.
+            </p>
+            <p>
+              Sessions emphasize identifying and revising unhelpful thinking patterns
+              and related behaviours, strengthening emotional regulation, and building
+              practical coping skills. The aim is realistic, achievable goals — and
+              a renewed sense of hope and self-efficacy.
+            </p>
+            <p>
+              Asking for help is an act of courage. Therapy is a confidential,
+              non-judgemental space to understand yourself and your relationships
+              more clearly.
+            </p>
+            <p class="text-[15px] text-muted/90">
+              Outside of practice, Lara enjoys cooking, baking, time with family and
+              friends, and travel.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5 max-w-4xl">
+            <div
+              class="rounded-xl bg-panel/95 border border-line p-6 shadow-soft hover:border-sage/35 transition-colors"
+            >
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-accent text-white font-serif font-bold text-sm">01</span>
+              <h3 class="font-serif text-xl font-semibold text-ink mt-4 mb-2">
+                Shared direction
+              </h3>
+              <p class="text-muted text-[15px] leading-relaxed">
+                You bring expertise on your own life; Lara brings clinical training.
+                Treatment planning is cooperative and transparent.
+              </p>
+            </div>
+            <div
+              class="rounded-xl bg-panel/95 border border-line p-6 shadow-soft hover:border-slate/35 transition-colors"
+            >
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-slate text-white font-serif font-bold text-sm">02</span>
+              <h3 class="font-serif text-xl font-semibold text-ink mt-4 mb-2">
+                Evidence-informed methods
+              </h3>
+              <p class="text-muted text-[15px] leading-relaxed">
+                Interventions are selected from approaches with strong clinical
+                support — adapted to your values, culture, and context.
+              </p>
+            </div>
+            <div
+              class="rounded-xl bg-panel/95 border border-line p-6 shadow-soft hover:border-clay/45 transition-colors"
+            >
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-clay text-white font-serif font-bold text-sm">03</span>
+              <h3 class="font-serif text-xl font-semibold text-ink mt-4 mb-2">
+                Skills you can use
+              </h3>
+              <p class="text-muted text-[15px] leading-relaxed">
+                Therapy connects insight with strategies you can apply between
+                sessions.
+              </p>
+            </div>
+            <div
+              class="rounded-xl bg-panel/95 border border-line p-6 shadow-soft hover:border-sage/45 transition-colors"
+            >
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-sage text-white font-serif font-bold text-sm">04</span>
+              <h3 class="font-serif text-xl font-semibold text-ink mt-4 mb-2">
+                Dignity &amp; respect
+              </h3>
+              <p class="text-muted text-[15px] leading-relaxed">
+                Care that honours faith, culture, and identity without assumption or
+                judgement.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Writing -->
+      <section id="writing" class="py-20 sm:py-28 border-b border-line bg-mist/40">
+        <div class="max-w-content mx-auto px-5 sm:px-8">
+          <p class="section-label text-[12px] font-bold uppercase text-slate mb-3">Publications</p>
+          <h2 class="font-serif text-4xl sm:text-[2.75rem] font-semibold text-ink mb-4">
+            Writing
+          </h2>
+          <p class="text-muted text-lg max-w-measure mb-10 leading-relaxed">
+            Articles below were originally published on the
+            <a
+              href="https://calgarycouplescounselling.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link-underline text-ink font-medium"
+              >Calgary Couples Counselling Centre</a
+            >
+            website.
+          </p>
+          <ul class="space-y-4 max-w-measure">
+            <li
+              class="rounded-xl border border-line bg-panel p-6 shadow-soft hover:shadow-lift transition-shadow border-l-4 border-l-accent"
+            >
+              <p class="font-semibold text-lg font-serif">
+                <a
+                  href="https://calgarycouplescounselling.com/how-to-prepare-for-your-first-couples-counselling-session/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-ink hover:text-accent transition-colors link-underline"
+                  >How to Prepare for your First Couples Counselling Session</a
+                >
+              </p>
+              <p class="text-sm text-muted mt-2">
+                Calgary Couples Counselling · March 2024
+              </p>
+            </li>
+            <li
+              class="rounded-xl border border-line bg-panel p-6 shadow-soft hover:shadow-lift transition-shadow border-l-4 border-l-sage"
+            >
+              <p class="font-semibold text-lg font-serif">
+                <a
+                  href="https://calgarycouplescounselling.com/the-power-of-forgiveness-how-to-transform-hurt-into-healing/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-ink hover:text-accent transition-colors link-underline"
+                  >The Power of Forgiveness: How to Transform Hurt into Healing</a
+                >
+              </p>
+              <p class="text-sm text-muted mt-2">
+                Calgary Couples Counselling · May 2024
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="py-20 sm:py-28 bg-gradient-to-br from-cream via-paper to-sage-muted/55">
+        <div class="max-w-content mx-auto px-5 sm:px-8">
+          <p class="section-label text-[12px] font-bold uppercase text-accent mb-3">Reach out</p>
+          <h2 class="font-serif text-4xl sm:text-[2.75rem] font-semibold text-ink mb-4">
+            Contact
+          </h2>
+          <p class="text-muted text-lg max-w-measure mb-14 leading-relaxed">
+            To schedule an appointment or ask whether Lara is accepting new
+            clients, please call or send a message.
+          </p>
+
+          <div class="grid lg:grid-cols-12 gap-8 lg:gap-12">
+            <div class="lg:col-span-5 space-y-8">
+              <div class="rounded-2xl bg-slate p-8 text-white shadow-lift">
+                <h3 class="text-xs font-bold uppercase tracking-widest text-white/70 mb-5">
+                  Phone
+                </h3>
+                <p class="text-2xl font-semibold">
+                  <a href="tel:+14032558577" class="hover:text-cream transition-colors"
+                    >(403) 255-8577</a
+                  >
+                </p>
+                <p class="text-white/80 mt-3 text-[15px]">
+                  Alternate:
+                  <a href="tel:+14032558570" class="underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                    >(403) 255-8570</a
+                  >
+                </p>
+              </div>
+              <div class="rounded-2xl border border-line bg-panel p-8 shadow-soft ring-1 ring-accent/10">
+                <h3 class="text-xs font-bold uppercase tracking-widest text-muted mb-5">
+                  Email
+                </h3>
+                <p class="text-xl font-semibold text-ink break-all">
+                  <a
+                    href="mailto:laraakinpelu@gmail.com"
+                    class="link-underline text-accent hover:text-accent-hover"
+                    >laraakinpelu@gmail.com</a
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div
+                class="rounded-2xl border border-line bg-panel/95 backdrop-blur p-8 sm:p-10 shadow-lift ring-1 ring-accent/15"
+              >
+                <h3 class="font-serif text-2xl font-semibold text-ink mb-2">
+                  Send a message
+                </h3>
+                <p class="text-sm text-muted mb-8">
+                  This form is for local preview only and does not send email. For
+                  a live site, connect it to a form service or replace with your
+                  preferred booking link.
+                </p>
+                <form id="contact-form" class="space-y-5">
+                  <div>
+                    <label for="name" class="block text-sm font-semibold text-ink mb-2"
+                      >Name</label
+                    >
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      class="w-full px-4 py-3 border border-line rounded-lg bg-cream/40 text-ink focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent"
+                    />
+                  </div>
+                  <div>
+                    <label for="email" class="block text-sm font-semibold text-ink mb-2"
+                      >Email</label
+                    >
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      class="w-full px-4 py-3 border border-line rounded-lg bg-cream/40 text-ink focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent"
+                    />
+                  </div>
+                  <div>
+                    <label for="phone-f" class="block text-sm font-semibold text-ink mb-2"
+                      >Phone</label
+                    >
+                    <input
+                      type="tel"
+                      id="phone-f"
+                      name="phone"
+                      class="w-full px-4 py-3 border border-line rounded-lg bg-cream/40 text-ink focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent"
+                    />
+                  </div>
+                  <div>
+                    <label for="message" class="block text-sm font-semibold text-ink mb-2"
+                      >Message</label
+                    >
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="4"
+                      class="w-full px-4 py-3 border border-line rounded-lg bg-cream/40 text-ink focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent resize-y min-h-[120px]"
+                    ></textarea>
+                  </div>
+                  <button
+                    type="submit"
+                    class="w-full sm:w-auto px-10 py-3.5 bg-gradient-to-r from-accent to-accent-hover text-white text-[15px] font-semibold rounded-lg shadow-soft hover:shadow-lift hover:brightness-105 transition-all"
+                  >
+                    Submit (demo)
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative border-t border-stone-800 bg-gradient-to-b from-ink to-[#0a0908] text-stone-300 py-16 overflow-hidden">
+      <div
+        class="pointer-events-none absolute inset-0 opacity-[0.1]"
+        style="background-image: radial-gradient(circle at 20% 80%, #5c483c 0%, transparent 45%), radial-gradient(circle at 80% 20%, #4f5e4f 0%, transparent 40%);"
+        aria-hidden="true"
+      ></div>
+      <div class="max-w-content mx-auto px-5 sm:px-8 relative">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
+          <div>
+            <p class="font-serif text-2xl font-semibold text-white mb-1">Lara Akinpelu</p>
+            <p class="h-0.5 w-16 bg-gradient-to-r from-clay to-sage mb-4 rounded-full" aria-hidden="true"></p>
+            <p class="text-sm text-stone-400 leading-relaxed max-w-xs">
+              MS, Registered Provisional Psychologist<br />
+              Calgary, Alberta
+            </p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-stone-500 mb-4">
+              Navigate
+            </p>
+            <ul class="space-y-2.5 text-sm">
+              <li>
+                <a href="#focus" class="hover:text-clay transition-colors">Focus of practice</a>
+              </li>
+              <li>
+                <a href="#about" class="hover:text-clay transition-colors">About</a>
+              </li>
+              <li>
+                <a href="#approach" class="hover:text-clay transition-colors">Approach</a>
+              </li>
+              <li>
+                <a href="#writing" class="hover:text-clay transition-colors">Writing</a>
+              </li>
+              <li>
+                <a href="#contact" class="hover:text-clay transition-colors">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-stone-500 mb-4">
+              Contact
+            </p>
+            <p class="text-sm mb-2">
+              <a href="tel:+14032558577" class="text-white font-medium hover:text-clay transition-colors"
+                >(403) 255-8577</a
+              >
+            </p>
+            <p class="text-sm">
+              <a
+                href="mailto:laraakinpelu@gmail.com"
+                class="text-stone-400 hover:text-clay transition-colors break-all"
+                >laraakinpelu@gmail.com</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="pt-8 border-t border-stone-700/80 flex flex-col sm:flex-row justify-between gap-4 text-xs text-stone-500">
+          <p>© 2026 Lara Akinpelu. All rights reserved.</p>
+          <a href="#" class="hover:text-clay transition-colors">Privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var img = document.getElementById("profile-photo");
+        var ph = document.getElementById("profile-placeholder");
+        img.addEventListener("error", function () {
+          img.classList.add("hidden");
+          ph.classList.remove("hidden");
+          ph.classList.add("flex");
+        });
+      })();
+
+      document.getElementById("contact-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var name = document.getElementById("name").value.trim();
+        if (!name) {
+          alert("Please enter your name.");
+          return;
+        }
+        alert(
+          "Thank you, " +
+            name +
+            ". This demo form does not send data — use your phone number or email workflow for real inquiries."
+        );
+        this.reset();
+      });
+    </script>
+  </body>
+</html>
